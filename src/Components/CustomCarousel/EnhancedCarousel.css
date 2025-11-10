@@ -1,0 +1,49 @@
+/* Enhanced styles for vertical carousel with improved click + drag functionality */
+.slick-vertical .slick-list {
+  cursor: grab;
+  user-select: none;
+  overflow-y: auto !important;
+  max-height: 400px;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+
+.slick-vertical .slick-list::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
+.slick-vertical .slick-list:active {
+  cursor: grabbing;
+}
+
+.slick-vertical .slick-track {
+  transition: transform 0.3s ease;
+}
+
+.slick-vertical .slick-slide {
+  transition: none;
+}
+
+.slick-vertical .slick-list * {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.slick-vertical .slick-list.dragging {
+  cursor: grabbing;
+  transition: none;
+}
+
+@media (max-width: 768px) {
+  .slick-vertical .slick-list {
+    max-height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .slick-vertical .slick-list {
+    max-height: 250px;
+  }
+}

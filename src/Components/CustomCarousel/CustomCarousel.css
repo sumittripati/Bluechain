@@ -1,0 +1,47 @@
+/* Additional styles for vertical carousel mouse drag functionality */
+.slick-vertical .slick-list {
+  cursor: grab;
+  user-select: none;
+  overflow-y: auto !important;
+  max-height: 400px;
+}
+
+.slick-vertical .slick-list:active {
+  cursor: grabbing;
+}
+
+.slick-vertical .slick-track {
+  transition: transform 0.3s ease;
+}
+
+/* Ensure smooth scrolling */
+.slick-vertical .slick-slide {
+  transition: none;
+}
+
+/* Prevent text selection during drag */
+.slick-vertical .slick-list * {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Custom scrollbar for vertical carousel */
+.slick-vertical .slick-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.slick-vertical .slick-list::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 2px;
+}
+
+.slick-vertical .slick-list::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 2px;
+}
+
+.slick-vertical .slick-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.5);
+}

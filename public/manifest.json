@@ -1,0 +1,36 @@
+{
+  "short_name": "Bitorio",
+  "name": "Bitorio",
+  "icons": [
+    {
+      "src": "./appLogo.svg",
+      "sizes": "1024x1024",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "./appIOSLogo.svg",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "appLogo.svg",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "appLogo.svg",
+      "type": "image/png",
+      "sizes": "384x384"
+    },
+    {
+      "src": "/icons/512-maskable.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}

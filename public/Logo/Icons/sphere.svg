@@ -1,0 +1,10 @@
+<svg width="45" height="39" viewBox="0 0 45 39" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="14.8429" cy="20.5853" r="14.8429" fill="#3094EA"/>
+<circle cx="30.1569" cy="14.8429" r="14.8429" fill="#D3EBFF"/>
+<mask id="mask0_535_8319" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="1" y="6" width="31" height="31">
+<circle cx="16.75" cy="21.5355" r="14.8429" transform="rotate(7.93617 16.75 21.5355)" fill="#F4FAFF"/>
+</mask>
+<g mask="url(#mask0_535_8319)">
+<circle cx="30.2608" cy="14.7359" r="14.8429" transform="rotate(7.93617 30.2608 14.7359)" fill="#F4FAFF"/>
+</g>
+</svg>
